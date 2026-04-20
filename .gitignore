@@ -1,0 +1,8 @@
+node_modules/
+.claude/
+
+# 运行时生成 / 本地私有数据
+data/
+
+# 打包产物
+*.tar.gz
